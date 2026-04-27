@@ -1,0 +1,12 @@
+{
+  "sourceDir": "",
+  "collectors": ["Alice", "Bob"],
+  "companies": ["Example Co Ltd"],
+  "port": 8765,
+  "llm": {
+    "provider": "zhipu",
+    "apiKey": "",
+    "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+    "model": "glm-4v-plus"
+  }
+}

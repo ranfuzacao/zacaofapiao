@@ -1,0 +1,5 @@
+{
+  "sourceDir": "./backend/test-data/invoices",
+  "collectors": ["张三", "李四", "王五"],
+  "companies": ["北京科技有限公司", "深圳创新有限公司", "上海贸易有限公司"]
+}

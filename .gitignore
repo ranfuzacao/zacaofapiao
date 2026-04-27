@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Environment files (contain sensitive data like API keys)
+.env
+.env.local
+.env.*.local
+
+# Config files (contain user-specific settings, invoice metadata, and API keys)
+backend/config/*
+!backend/config/.gitkeep
+!backend/config/config.example.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# Generated test PDFs
+backend/test-data/invoices/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Agent / local development tools
+.claude/
+.omc/
+.pids/
+AGENTS.md
+CLAUDE.md
+
+# Test data (optional, uncomment if you don't want to track test data)
+# backend/test-data/

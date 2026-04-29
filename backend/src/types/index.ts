@@ -91,7 +91,7 @@ export interface CollectorStats {
   categoryAmounts: Record<string, number>;
   /** 各分类发票数量 */
   categoryCounts?: Record<string, number>;
-  /** 报销单编号 (ytfa-YYYYMMDD-NNNN) */
+  /** 报销单编号 (fapiao-YYYYMMDD-NNNN) */
   reportNumber?: string;
   /** 发票明细列表 */
   invoices: Array<{

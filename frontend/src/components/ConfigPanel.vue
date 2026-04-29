@@ -10,14 +10,6 @@
 
       <el-divider content-position="left">AI 识别配置</el-divider>
 
-      <el-form-item label="服务商" prop="provider">
-        <el-select v-model="form.provider" placeholder="请选择LLM服务商" clearable>
-          <el-option label="智谱AI (GLM-4V)" value="zhipu" />
-          <el-option label="OpenAI (GPT-4V)" value="openai" />
-          <el-option label="其他" value="other" />
-        </el-select>
-      </el-form-item>
-
       <el-form-item label="API Key" prop="apiKey">
         <el-input
           v-model="form.apiKey"
@@ -34,12 +26,12 @@
           placeholder="https://open.bigmodel.cn/api/paas/v4"
           clearable
         />
-        <div class="form-tip">智谱AI默认: https://open.bigmodel.cn/api/paas/v4</div>
+        <div class="form-tip">默认: https://open.bigmodel.cn/api/paas/v4</div>
       </el-form-item>
 
       <el-form-item label="模型" prop="model">
         <el-input v-model="form.model" placeholder="glm-4v-plus" clearable />
-        <div class="form-tip">智谱AI推荐: glm-4v-plus</div>
+        <div class="form-tip">推荐: glm-4v-plus</div>
       </el-form-item>
 
       <el-form-item>
@@ -60,7 +52,6 @@ const saving = ref(false);
 
 const form = reactive({
   port: 8765,
-  provider: '',
   apiKey: '',
   baseUrl: '',
   model: '',
@@ -72,7 +63,6 @@ async function loadConfig() {
   try {
     const data = await getConfig();
     form.port = data.port || 8765;
-    form.provider = data.llm?.provider || '';
     form.apiKey = data.llm?.apiKey || '';
     form.baseUrl = data.llm?.baseUrl || '';
     form.model = data.llm?.model || '';
@@ -91,7 +81,7 @@ async function handleSave() {
       companies: fullConfig.companies || [],
       port: form.port,
       llm: {
-        provider: form.provider.trim(),
+        provider: 'zhipu',
         apiKey: form.apiKey.trim(),
         baseUrl: form.baseUrl.trim(),
         model: form.model.trim(),

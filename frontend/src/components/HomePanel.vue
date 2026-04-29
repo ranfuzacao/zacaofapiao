@@ -430,7 +430,7 @@ const reportExampleData: CollectorStats = {
     餐饮招待: 1,
     办公用品: 1,
   },
-  reportNumber: 'ytfa-20260421-0001',
+  reportNumber: 'fapiao-20260421-0001',
   invoices: [
     {
       invoiceNumber: '31002341321099876123',
@@ -626,7 +626,7 @@ function fmtAmt(n: number): string {
 }
 
 function formatCollectorReport(stats: CollectorStats): string {
-  const rn = stats.reportNumber || 'ytfa-00000000-0000';
+  const rn = stats.reportNumber || 'fapiao-00000000-0000';
   const now = new Date();
   const ds = `${now.getFullYear()}.${String(now.getMonth() + 1).padStart(2, '0')}.${String(now.getDate()).padStart(2, '0')}`;
   const W = 80;

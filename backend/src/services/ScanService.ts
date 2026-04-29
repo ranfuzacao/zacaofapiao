@@ -496,7 +496,7 @@ export class ScanService {
 
   /**
    * 生成报销单编号
-   * 格式: ytfa-YYYYMMDD-NNNN
+   * 格式: fapiao-YYYYMMDD-NNNN
    */
   private async generateReportNumber(): Promise<string> {
     const counterFilePath = path.join(process.cwd(), 'config', 'report_counter.json');
@@ -523,6 +523,6 @@ export class ScanService {
       'utf-8'
     );
 
-    return `ytfa-${dateStr}-${String(newSeq).padStart(4, '0')}`;
+    return `fapiao-${dateStr}-${String(newSeq).padStart(4, '0')}`;
   }
 }

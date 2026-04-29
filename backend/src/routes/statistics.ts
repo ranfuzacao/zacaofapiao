@@ -72,7 +72,7 @@ function formatAmount(n: number): string {
  * 生成单个归集人的报销表 TXT 内容
  */
 function generateSingleCollectorReport(stats: CollectorStats): string {
-  const reportNumber = stats.reportNumber || 'ytfa-00000000-0000';
+  const reportNumber = stats.reportNumber || 'fapiao-00000000-0000';
   const now = new Date();
   const dateStr = `${now.getFullYear()}.${String(now.getMonth() + 1).padStart(2, '0')}.${String(now.getDate()).padStart(2, '0')}`;
   const INNER = 80;
